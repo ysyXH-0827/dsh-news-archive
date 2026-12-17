@@ -1,0 +1,27 @@
+{
+ "generatedAt": "2026-12-17T19:33:25.823Z",
+ "targetDate": "2026-12-18",
+ "title": "日报｜2026-12-18",
+ "topic": null,
+ "scale": "medium",
+ "uniqueItems": [],
+ "allItems": [],
+ "stats": {
+  "elapsedMs": 1,
+  "totalItems": 0,
+  "uniqueItems": 0,
+  "dupTitlesDropped": 0,
+  "cacheHits": 0,
+  "staleHits": 0,
+  "archive": {
+   "days": [],
+   "items": 0,
+   "skippedLive": false
+  },
+  "trippedFeeds": [],
+  "skippedExtraFeeds": [],
+  "boardCounts": {},
+  "byDay": {},
+  "bySource": {}
+ }
+}
